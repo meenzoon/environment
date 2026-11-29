@@ -1,10 +1,10 @@
-# 분야별 추천 Python 라이브러리
+# 분야별 Python 라이브러리
 
 > - **출처**: 위키독스(WikiDocs) 「[함께해요 파이썬 생태계](https://wikidocs.net/book/14021)」 중 "분야별 추천 Python 라이브러리" 표
 > - **옮긴 날짜**: 2026-11-29
+> - **† 표시**: 위 출처에 없는 항목(새로 만든 분야 포함)으로, 이 저장소 작성자가 직접 추가했습니다. 링크는 위키독스가 아니라 각 프로젝트의 공식 사이트이며(2026-11-29 접속 확인), 항목을 넣은 분야도 직접 정했습니다.
 
-아래 표는 위 출처의 표를 수정 없이 그대로 옮긴 것입니다. 원문의 저작권과 이용 조건은 위 출처를 따릅니다.
-이 표에 없는 항목은 [추가로 정리한 라이브러리](additional-libraries.md)에 따로 정리했습니다.
+† 표시가 없는 항목은 위 출처의 표를 수정 없이 그대로 옮긴 것입니다. 원문의 저작권과 이용 조건은 위 출처를 따릅니다.
 
 | 대분류 | 분야 | 라이브러리들 |
 | --- | --- | --- |
@@ -14,12 +14,14 @@
 |  | 비디오 처리 | [MoviePy](https://wikidocs.net/226777), [OpenCV](https://wikidocs.net/226773) |
 |  | 자연어 처리 | [NLTK](https://wikidocs.net/227582), [spaCy](https://wikidocs.net/227583), [Gensim](https://wikidocs.net/233744), [KoNLPy](https://wikidocs.net/227581) |
 |  | 시계열 데이터 | **[Statsmodels](https://wikidocs.net/230300)**, [Facebook's Prophet](https://wikidocs.net/234456) |
-|  | 데이터 시각화 | **[Matplotlib](https://wikidocs.net/226672)**, [Seaborn](https://wikidocs.net/226673), [Plotly](https://wikidocs.net/226674), [Bokeh](https://wikidocs.net/226676) |
+|  | 데이터 시각화 | **[Matplotlib](https://wikidocs.net/226672)**, [Seaborn](https://wikidocs.net/226673), [Plotly](https://wikidocs.net/226674), [Bokeh](https://wikidocs.net/226676), [folium](https://python-visualization.github.io/folium/latest/) †, [Dash](https://dash.plotly.com) † |
 |  | 머신 러닝 및 딥러닝 | [scikit-learn](https://wikidocs.net/226634), [TensorFlow](https://wikidocs.net/226635), [PyTorch](https://wikidocs.net/226636), [Keras](https://wikidocs.net/226637), [FastAI](https://wikidocs.net/236727) |
+|  | 분산 컴퓨팅 † | [Ray](https://www.ray.io) † |
+|  | LLM 프레임워크 † | [DSPy](https://dspy.ai) † |
 | 웹 개발 | 웹 프레임워크 | [Flask](https://wikidocs.net/226650), [Django](https://wikidocs.net/226649), **[FastAPI](https://wikidocs.net/226651)** |
 |  | 웹 스크래핑 | **[Playwright](https://wikidocs.net/231787)**, **[Selenium](https://wikidocs.net/226658)**, [BeautifulSoup](https://wikidocs.net/226659), [Scrapy](https://wikidocs.net/226660) |
 |  | API 개발 | **[FastAPI](https://wikidocs.net/226651)**, [Flask-RESTful](https://wikidocs.net/226650#flask-restful-flask-restful-api), [Django REST framework](https://wikidocs.net/226649#django-rest-framework-drf) |
-|  | 웹 App | **[Streamlit](https://wikidocs.net/226653)** |
+|  | 웹 App | **[Streamlit](https://wikidocs.net/226653)**, [Taipy](https://taipy.io) †, [Dash](https://dash.plotly.com) † |
 |  | 클라우드 인터페이스 | [boto3 (for AWS)](https://wikidocs.net/227896), [google-cloud-python (GCP)](https://wikidocs.net/236788), [azure-sdk-for-python (Azure)](https://wikidocs.net/236789) |
 | 네트워킹 | 비동기 프로그래밍 | [asyncio](https://wikidocs.net/227613), [aiohttp](https://wikidocs.net/229758), [Twisted](https://wikidocs.net/236712) |
 |  | 네트워크 자동화 | [Ansible](https://wikidocs.net/226841), [Fabric](https://wikidocs.net/226840), [Paramiko](https://wikidocs.net/226839) |
